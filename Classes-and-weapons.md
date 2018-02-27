@@ -1,0 +1,1 @@
+There will be 5 classes Lone-wolf, Medic, Heavy, Runner and Sharp-Shooter.
