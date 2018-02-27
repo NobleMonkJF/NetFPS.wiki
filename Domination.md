@@ -1,0 +1,1 @@
+Domination is simple, there will be 3 capture points, each teams start with 200 points. For each capture point red team has blue team bleeds 1 point per second and vise-versa. fist team to lose all there points loses.
