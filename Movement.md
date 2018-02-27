@@ -1,0 +1,1 @@
+The movement will feel fast and fluid. There will be wall run and jump packs. There will be a cool down on the jump pack to prevent spamming. Wall running will be be unlimited, and can be done on all vertical walls, the player will be able to do up and down but must keep forward momentum.
