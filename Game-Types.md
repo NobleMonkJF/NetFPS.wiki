@@ -1,0 +1,1 @@
+there will be 2 game types, domination and search and destroy. the teams will be of 5 players each and will hopefully incorporate bots in the future.
