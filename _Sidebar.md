@@ -1,4 +1,5 @@
 - [Overview](https://github.com/NobleMonkJF/NetFPS/wiki/Overview)
+- [Naming Convention](https://github.com/NobleMonkJF/NetFPS/wiki/Nameing-Conventions)
 - [Classes and Weapons](https://github.com/NobleMonkJF/NetFPS/wiki/Classes-and-Weapons)
 - [Movement](https://github.com/NobleMonkJF/NetFPS/wiki/Movement)
 - [Game Types](https://github.com/NobleMonkJF/NetFPS/wiki/Game-Types)
